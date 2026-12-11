@@ -1,15 +1,15 @@
 {
-  "name": "通関士試験対策 POP & FEVER 2026",
-  "short_name": "通関士POP2026",
+  "name": "通関士完全攻略・神殿書庫",
+  "short_name": "通関士神殿書庫",
   "start_url": "./index.html",
   "display": "standalone",
-  "background_color": "#fff1f2",
-  "theme_color": "#f43f5e",
+  "background_color": "#09090b",
+  "theme_color": "#09090b",
   "icons": [
     {
-      "src": "icon.jpg",
+      "src": "icon.png",
       "sizes": "512x512",
-      "type": "image/jpeg",
+      "type": "image/png",
       "purpose": "any maskable"
     }
   ]
